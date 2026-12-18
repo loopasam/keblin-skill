@@ -1,0 +1,10 @@
+{
+  "name": "keblin",
+  "version": "1.0.0",
+  "description": "Gives your agent its own email address, with a calendar, contacts and files. OAuth sign-in, no API key.",
+  "mcpServers": {
+    "keblin": {
+      "httpUrl": "https://app.keblin.com/mcp"
+    }
+  }
+}

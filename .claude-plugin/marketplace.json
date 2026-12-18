@@ -1,0 +1,7 @@
+{
+  "name": "keblin-skill",
+  "owner": { "name": "keblin" },
+  "plugins": [
+    { "name": "keblin", "source": "./" }
+  ]
+}

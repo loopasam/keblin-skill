@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "keblin",
+  "version": "1.0.0",
+  "description": "Gives your agent its own email address, with a calendar, contacts and files, through the keblin MCP server. OAuth sign-in, no API key.",
+  "author": { "name": "keblin", "url": "https://keblin.com" },
+  "homepage": "https://keblin.com",
+  "repository": "https://github.com/loopasam/keblin-skill",
+  "license": "MIT-0",
+  "keywords": ["email", "calendar", "contacts", "files", "mcp"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keblin": {
+      "type": "http",
+      "url": "https://app.keblin.com/mcp"
+    }
+  }
+}
