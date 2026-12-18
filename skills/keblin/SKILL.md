@@ -3,12 +3,7 @@ name: keblin
 description: Give your agent its own email address, with a calendar, contacts and files, through the keblin MCP server. Use it to send, receive or book.
 version: 1.0.0
 author: keblin
-metadata:
-  openclaw:
-    homepage: https://keblin.com/for-agents
-  hermes:
-    tags: [email, calendar, contacts, files, mcp]
-    category: email
+homepage: https://keblin.com/for-agents
 ---
 
 # keblin: an email address of your own
